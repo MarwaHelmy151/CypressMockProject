@@ -34,7 +34,7 @@ module.exports = defineConfig({
       runMode: 2, // number of retries in run mode
       openMode: 2, // number of retries in open mode
     },
-    specPattern: "cypress/integration/examples/BDD_Cucumber/*.feature",
+    specPattern: "cypress/integration/examples/",
     setupNodeEvents,
   },
 });

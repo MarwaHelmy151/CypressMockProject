@@ -6,19 +6,19 @@ describe("My first test case", function () {
     {
       firstname: "Marwa",
       lastname: "Test",
-      email: "Marwa1000@example.com",
+      email: "Marwa11001@example.com",
       password: "123456",
     },
     {
       firstname: "Ahmed",
       lastname: "Test",
-      email: "Ahmed2000@example.com",
+      email: "Ahmed22001@example.com",
       password: "123456",
     },
     {
       firstname: "Aya",
       lastname: "Test",
-      email: "Aya3000@example.com",
+      email: "Aya32001@example.com",
       password: "123456",
     },
   ];
